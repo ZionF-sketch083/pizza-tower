@@ -4,10 +4,10 @@ import com.pluralsight.product.Pizza;
 
 import java.math.BigDecimal;
 
-public abstract class Toppings extends Pizza {
+public abstract class Topping extends Pizza {
     private String name;
 
-    public Toppings(String name) {
+    public Topping(String name) {
         this.name = name;
     }
 
