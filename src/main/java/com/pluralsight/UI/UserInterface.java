@@ -41,6 +41,50 @@ public class UserInterface {
 
     public void displayOrderScreen(){
 
+        boolean stop = false;
+
+        while (!stop){
+            System.out.println("===== What would you like to order? =====");
+            System.out.println("1) Add Pizza");
+            System.out.println("2) Add Drink");
+            System.out.println("3) Add Garlic Knots");
+            System.out.println("4) Checkout");
+            System.out.println("0) Cancel Order");
+            System.out.print("Your Input: ");
+            String input = scanner.nextLine();
+
+            switch (input){
+                case "1" -> {
+                    addPizza();
+                    break;
+                }
+
+                case "2" -> {
+                    addDrink();
+                    break;
+                }
+
+                case "3" -> {
+                    addGarlicKnots();
+                    break;
+                }
+
+                case "4" -> {
+                    checkout();
+                    break;
+                }
+
+                case "0" -> {
+                    cancelOrder();
+                    break;
+                }
+
+                default -> System.out.println("Invalid option. Please put an input that's display above.");
+            }
+    }
+
+
+
     }
 
     public void addPizza(){

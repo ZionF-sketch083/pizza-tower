@@ -1,4 +1,6 @@
 package com.pluralsight.product;
 
-public class Pizza {
+import com.pluralsight.UI.Order;
+
+public class Pizza extends Order {
 }

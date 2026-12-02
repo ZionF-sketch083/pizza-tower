@@ -1,4 +1,9 @@
 package com.pluralsight.product;
 
-public class Product {
+import java.math.BigDecimal;
+
+public abstract class Product {
+    private BigDecimal price;
+
+    public abstract BigDecimal getPrice();
 }

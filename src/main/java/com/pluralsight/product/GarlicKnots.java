@@ -1,4 +1,6 @@
 package com.pluralsight.product;
 
-public class GarlicKnots {
+import com.pluralsight.UI.Order;
+
+public class GarlicKnots extends Order {
 }
