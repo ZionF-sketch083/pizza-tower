@@ -76,6 +76,7 @@ public class UserInterface {
 
                 case "0" -> {
                     cancelOrder();
+                    stop = true;
                     break;
                 }
 
@@ -88,8 +89,7 @@ public class UserInterface {
     }
 
     public void addPizza(){
-
-
+        System.out.println("What kind of crust would you like?");
     }
 
     public void addDrink(){
@@ -107,4 +107,11 @@ public class UserInterface {
     public void cancelOrder(){
 
     }
+
+
+
 }
+
+
+
+

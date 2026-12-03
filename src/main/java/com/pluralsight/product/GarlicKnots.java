@@ -4,13 +4,16 @@ import com.pluralsight.UI.Order;
 
 import java.math.BigDecimal;
 
-public class GarlicKnots extends Order {
-
-    public GarlicKnots(){
-
-    }
+public class GarlicKnots implements Product {
 
     public BigDecimal getPrice(){
-        return getPrice();
+        return new BigDecimal("1.50");
     }
+
+    @Override
+    public String getDescription() {
+        return "";
+    }
+
+
 }

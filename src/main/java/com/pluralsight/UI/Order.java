@@ -3,17 +3,18 @@ package com.pluralsight.UI;
 import com.pluralsight.product.Product;
 
 import java.math.BigDecimal;
+import java.util.ArrayList;
 import java.util.List;
 
 public class Order {
     private List<Product> products;
 
-    public void addProduct(){
-        for (Product product : products) {
-            System.out.println(product);
-        }
+    public Order(List<Product> products) {
+        this.products = new ArrayList<>();
+    }
 
-
+    public void addProduct(Product product){
+        products.add(product);
     }
 
     public BigDecimal getTotal(){
@@ -24,6 +25,10 @@ public class Order {
         }
 
         return total;
+    }
+
+    public boolean isEmpty(){
+        return products.isEmpty();
     }
 
 
