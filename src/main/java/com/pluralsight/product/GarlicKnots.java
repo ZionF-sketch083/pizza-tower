@@ -12,7 +12,7 @@ public class GarlicKnots implements Product {
 
     @Override
     public String getDescription() {
-        return "";
+        return "Garlic Knots:  " + getPrice();
     }
 
 

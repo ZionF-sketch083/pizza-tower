@@ -2,7 +2,7 @@ package com.pluralsight.toppings;
 
 import java.math.BigDecimal;
 
-public class Premium extends Topping{
+public abstract class Premium extends Topping{
     private boolean extra;
 
     public Premium(String name, boolean extra) {
@@ -18,8 +18,5 @@ public class Premium extends Topping{
         this.extra = extra;
     }
 
-    @Override
-    public BigDecimal getPrice(String size) {
-        return null;
-    }
+    public abstract BigDecimal getPrice(String size);
 }

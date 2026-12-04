@@ -43,6 +43,6 @@ public class Drink implements Product {
 
     @Override
     public String getDescription() {
-        return "";
+        return "Drinks: " + getPrice();
     }
 }

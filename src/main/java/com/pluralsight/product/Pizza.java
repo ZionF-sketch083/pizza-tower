@@ -51,11 +51,23 @@ public class Pizza implements Product {
     public BigDecimal getPrice(){
         BigDecimal price = BigDecimal.ZERO;
 
+        if (size.equalsIgnoreCase("8")){
+            price = new BigDecimal("8.50");
+        } else if (size.equalsIgnoreCase("12")) {
+            price = new BigDecimal("12.00");
+        } else if (size.equalsIgnoreCase("16")) {
+            price = new BigDecimal("16.50");
+        }
+
+        for (Topping topping : toppings) {
+            price = price.add(topping.getPrice(size));
+        }
+
         return price;
     }
 
     @Override
     public String getDescription() {
-        return "";
+        return "Pizza: " + getPrice();
     }
 }

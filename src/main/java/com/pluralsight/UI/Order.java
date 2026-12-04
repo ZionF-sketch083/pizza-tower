@@ -9,7 +9,7 @@ import java.util.List;
 public class Order {
     private List<Product> products;
 
-    public Order(List<Product> products) {
+    public Order() {
         this.products = new ArrayList<>();
     }
 

@@ -8,6 +8,7 @@ public class Cheese extends Premium{
         super(name, extra);
     }
 
+    @Override
     public BigDecimal getPrice(String size){
         BigDecimal price = BigDecimal.ZERO;
 
