@@ -18,6 +18,7 @@ public class Program {
                 "   ██║   ██║   ██║██║███╗██║██╔══╝  ██╔══██╗\n" +
                 "   ██║   ╚██████╔╝╚███╔███╔╝███████╗██║  ██║\n" +
                 "   ╚═╝    ╚═════╝  ╚══╝╚══╝ ╚══════╝╚═╝  ╚═╝");
+        System.out.println("=================== PIZ-PIZZA ===================== PIZ-PIZZA ================ PIZ-PIZZA ================= PIZ-PIZZA ============");
         UserInterface screen = new UserInterface();
         screen.displayHomeScreen();
     }
